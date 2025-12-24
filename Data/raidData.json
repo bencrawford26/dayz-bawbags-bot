@@ -1,0 +1,67 @@
+{
+  "playerSummaries": [
+    {
+      "userId": "418868448932659200",
+      "attended": 1,
+      "missed": 0
+    },
+    {
+      "userId": "884100321968807946",
+      "attended": 0,
+      "missed": 1
+    },
+    {
+      "userId": "917253114082500628",
+      "attended": 0,
+      "missed": 1
+    },
+    {
+      "userId": "918322761821208586",
+      "attended": 0,
+      "missed": 1
+    },
+    {
+      "userId": "1328072374884503587",
+      "attended": 0,
+      "missed": 1
+    },
+    {
+      "userId": "1417246763278008401",
+      "attended": 0,
+      "missed": 1
+    }
+  ],
+  "records": [
+    {
+      "timestamp": "2025-12-24T09:36:18.370Z",
+      "coming": [
+        {
+          "id": "418868448932659200",
+          "name": "Benji"
+        }
+      ],
+      "notComing": [
+        {
+          "id": "884100321968807946",
+          "name": "Nalaculamacumla"
+        },
+        {
+          "id": "917253114082500628",
+          "name": "bawbag_yer_maw"
+        },
+        {
+          "id": "918322761821208586",
+          "name": "filthyp3te"
+        },
+        {
+          "id": "1328072374884503587",
+          "name": "Jihadi John"
+        },
+        {
+          "id": "1417246763278008401",
+          "name": "dominky"
+        }
+      ]
+    }
+  ]
+}
